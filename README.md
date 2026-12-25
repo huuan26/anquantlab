@@ -8,8 +8,6 @@ Interactive Quantitative Alpha & Small-Sample Falsification Terminal powered by 
 
 ![AnQuantLab English Workbench Demo](docs/anquantlab_demo.webp)
 
-*End-to-end English workbench walkthrough: Interactive Guide & Real Data import notes (Binance / Stooq) -> Case 1 backtest -> No-Trade Buffer sensitivity -> 4-stage Factor X-Ray & 5-Factor Spanning -> Crash-Test suite (2D Sharpe Surface, CSCV PBO, Bootstrap, Romano-Wolf, CUSUM) -> Standalone `Polars + polars-anta` code export.*
-
 ## Key Capabilities
 
 1. **Dynamic 223-Function Catalog & Safe Causal AST DSL**:
